@@ -90,7 +90,7 @@ For working more comftable with your Ubuntu System you should install the Guest 
 
 ## Setting up Guest Additions
 
-_First install the gcc make perl packages_
+_First install the gcc make perl packages by opening the terminal with "CTRL + ALT + T" and use:_
 
 `sudo apt-get update`
 
