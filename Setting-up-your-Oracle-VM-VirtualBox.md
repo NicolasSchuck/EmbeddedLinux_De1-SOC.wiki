@@ -39,7 +39,7 @@ _Start VirtualBox_
 
 ***
 
-5. Execute VirtualBox Extension Pack
+5. Execute VirtualBox Extension Pack (This enables USB 2.0 and USB 3.0 support among other usefull functions)
 
 ***
 
