@@ -133,3 +133,5 @@ _To get access with your user, you need to add your user to the vboxsf group, wh
 ***
 
 ## Next Page
+
+[Setting up Git](https://github.com/NicolasSchuck/EmbeddedLinux_De1-SOC/wiki/Setting-up-Git)
