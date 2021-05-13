@@ -23,8 +23,47 @@ _install libcurl4 for SmartGit_
 
 `sudo apt-get install libcurl4`
 
-_extract your smartgit.tar.gz by right clicking and "extract to" and start Terminal in smartgit/bin/ by right click and "open in Terminal"_
+_extract your smartgit.tar.gz by right clicking and "extract to" and start Terminal in "smartgit/bin/" by right click and "open in Terminal"_
 
-[[images/git/smartgit.png]]
+[[images/Ubuntu/settingUpGit/smartgit.png]]
+
+_execute smartgit.sh in terminal_
+
+`sh smartgit.sh`
+
+_the installation should start_
+
+[[images/Ubuntu/settingUpGit/smartgit3.png]]
+
+_select your license and agreement_
+
+
+[[images/Ubuntu/settingUpGit/smartgit4.png]]
+
+_setting up user for commits_
+
+[[images/Ubuntu/settingUpGit/smartgit5.png]]
+
+_select SSH client_
+
+[[images/Ubuntu/settingUpGit/smartgit6.png]]
+
+_select your preferred presentation style_
+
+[[images/Ubuntu/settingUpGit/smartgit7.png]]
+
+_choose your privacy setup_
+
+[[images/Ubuntu/settingUpGit/smartgit8.png]]
+
+_add a menu item for more comftable access_
+
+`sh add-menuitem.sh`
 
 ***
+
+Now your Git application is ready to go.
+
+## Next Page
+
+[Setting up Quartus](https://github.com/NicolasSchuck/EmbeddedLinux_De1-SOC/wiki/Setting-up-Quartus)
