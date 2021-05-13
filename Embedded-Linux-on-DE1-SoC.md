@@ -8,7 +8,39 @@ Now we are going to setup our first Embedded Linux project. This page will be ba
 
 # Create a new Quartus Project
 
+***
 
+## New Project
+
+_File -> New Project Wizard... -> Project Wizard will start_
+
+[[images/EmbeddedLinux/newProject/newProject1.png]]
+
+_After clicking Next select a project name and working directory_
+
+[[images/EmbeddedLinux/newProject/newProject2.png]]
+
+_Create an empty project_
+
+[[images/EmbeddedLinux/newProject/newProject3.png]]
+
+_Add no files_
+
+[[images/EmbeddedLinux/newProject/newProject4.png]]
+
+_Select the Cyclone V 5CSEMA5F31C6 FPGA_
+
+[[images/EmbeddedLinux/newProject/newProject5.png]]
+
+_Choose VHDL for your ModelSim simulation tool_
+
+[[images/EmbeddedLinux/newProject/newProject6.png]]
+
+_You will get this final page then click finish_
+
+[[images/EmbeddedLinux/newProject/newProject7.png]]
+
+***
 
 
 
