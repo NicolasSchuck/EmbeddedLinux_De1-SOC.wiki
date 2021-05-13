@@ -12,7 +12,7 @@ This Page will guide you through the Installation process of your Ubuntu VM.
 
 ***
 
-## Setting up Ubuntu
+# Setting up Ubuntu
 
 _Start your Virtual Machine_
 
@@ -60,7 +60,7 @@ _Choose your introduction settings_
 
 ***
 
-## Possible Network issues
+# Possible Network issues
 
 If you have no internet access with your VM this is a possible workaround to fix this issue.
 
@@ -82,10 +82,30 @@ _You should restart your PC now_
 
 ***
 
-## Install VirtualBox Guest Additions
+# Install VirtualBox Guest Additions
 
 For working more comftable with your Ubuntu System you should install the Guest Additions. These provide for example a user defined display resolution and a direct data exchange via drag and drop or shared folders.
 
+***
 
+## Setting up Guest Additions
+
+_First install the gcc make perl packages_
+
+`sudo apt-get update`
+
+`sudo apt-get install build-essential gcc make perl dkms`
+
+_Select on your running VM: Devices -> CD/DVD Devices and mount your VB_GuestAdditions.iso_
+
+[[images/Ubuntu/guestadditions/guestadditions1.png]]
+
+_The autorun window should pop up -> select run_
+
+[[images/Ubuntu/guestadditions/guestadditions2.png]]
+
+_Restart your system after the Process has finished_
+
+***
 
 ## Next Page
