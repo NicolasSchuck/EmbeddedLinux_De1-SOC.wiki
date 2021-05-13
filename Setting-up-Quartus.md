@@ -8,6 +8,60 @@ Now we are going to Setup our development envirionment, which we are going to ne
 
 # Setting up
 
-1. Download [QuartusPrimeLite](https://fpgasoftware.intel.com/?edition=lite&platform=linux)
+1. Download [QuartusPrimeLite](https://fpgasoftware.intel.com/?edition=lite&platform=linux) with your VM
+2. Download [SoC EDS Development Suite](https://fpgasoftware.intel.com/soceds/20.1/?edition=standard&download_manager=direct&platform=linux) with your VM
+
+# Install Quartus
+
+***
+
+_First install the libcanberra-gtk-module_
+
+`sudo apt-get install libcanberra-gtk-module libcanberra-gkt3-module`
+
+_Extract Quartus-lite via right click menu_
+
+[[images/Ubuntu/settingUpQuartus/quartus1.png]]
+
+_Execute the quartus setup within the quartus_lite folder_
+
+`sh setup.sh`
+
+_The Setup should start_
+
+[[images/Ubuntu/settingUpQuartus/quartus4.png]]
+
+_Accept the license agreement_
+
+[[images/Ubuntu/settingUpQuartus/quartus5.png]]
+
+_Select your installation directory_
+
+[[images/Ubuntu/settingUpQuartus/quartus6.png]]
+
+_Select your needed componens of Quartus_
+
+[[images/Ubuntu/settingUpQuartus/quartus7.png]]
+
+_Click Next to start the installation_
+
+[[images/Ubuntu/settingUpQuartus/quartus8.png]]
+
+_Let the setup create a desktop icon and start Quartus_
+
+[[images/Ubuntu/settingUpQuartus/quartus9.png]]
+
+***
+
+# Install SoC EDS Development Suite
+
+_Close Quartus and double click the SoCEDSSetup.run file_
+_Click through the installation as in the Quartus setup_
+
+***
+
+Now we are ready to start our first project.
 
 ## Next Page
+
+[Embedded Linux on DE1-SoC](https://github.com/NicolasSchuck/EmbeddedLinux_De1-SOC/wiki/Embedded-Linux-on-DE1-SoC)
