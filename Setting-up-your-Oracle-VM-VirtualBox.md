@@ -11,7 +11,7 @@ This page will help you to set up your VirtualBox under Windows
 4. Execute VirtualBox installer (I am using VirtualBox-6.1.18)
 ***
 
-### Install VirtualBox
+## Install VirtualBox
 
 _Starting Setup_
 
@@ -43,7 +43,7 @@ _Start VirtualBox_
 
 ***
 
-### Install Virtual Box Extension Pack
+## Install Virtual Box Extension Pack
 
 _Click Install_
 
@@ -63,7 +63,7 @@ _Installation Successful_
 
 ***
 
-### Setting up VM
+## Setting up VM
 
 _Click "New" in VirtualBox_
 
