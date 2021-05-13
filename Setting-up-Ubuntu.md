@@ -5,14 +5,14 @@
 
 This Page will guide you through the Installation process of your Ubuntu VM.
 
-## Setting up
+# Setting up
 
 1. Download [Ubuntu.iso](https://ubuntu.com/download/desktop)
 2. Install Ubuntu
 
 ***
 
-# Setting up Ubuntu
+## Setting up Ubuntu
 
 _Start your Virtual Machine_
 
@@ -60,7 +60,7 @@ _Choose your introduction settings_
 
 ***
 
-# Possible Network issues
+## Possible Network issues
 
 If you have no internet access with your VM this is a possible workaround to fix this issue.
 
