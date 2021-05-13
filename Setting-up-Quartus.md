@@ -66,4 +66,4 @@ Now we are ready to start our first project.
 
 ## Next Page
 
-[Embedded Linux on DE1-SoC](https://github.com/NicolasSchuck/EmbeddedLinux_De1-SOC/wiki/1.-Embedded-Linux-on-DE1-SoC)
+[1. Embedded Linux on DE1-SoC](https://github.com/NicolasSchuck/EmbeddedLinux_De1-SOC/wiki/1.-Embedded-Linux-on-DE1-SoC)
