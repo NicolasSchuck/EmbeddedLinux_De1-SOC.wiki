@@ -78,6 +78,14 @@ _Select your regular Network and VirtualBox Network and activate a Network Bridg
 
 [[images/Ubuntu/network_issues/network4.png]]
 
+_You should restart your PC now_
+
 ***
+
+## Install VirtualBox Guest Additions
+
+For working more comftable with your Ubuntu System you should install the Guest Additions. These provide for example a user defined display resolution and a direct data exchange via drag and drop or shared folders.
+
+
 
 ## Next Page
