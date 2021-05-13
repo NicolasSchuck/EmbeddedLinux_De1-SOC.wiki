@@ -19,6 +19,12 @@ _first install git by opening your terminal with "CTRL + ALT + T" and use:_
 
 `sudo apt-get install git`
 
-_extract your smartgit.tar.gz_
+_install libcurl4 for SmartGit_
+
+`sudo apt-get install libcurl4`
+
+_extract your smartgit.tar.gz by right clicking and "extract to" and start Terminal in smartgit/bin/ by right click and "open in Terminal"_
+
+
 
 ***
