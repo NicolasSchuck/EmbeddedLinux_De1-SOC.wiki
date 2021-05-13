@@ -25,6 +25,6 @@ _install libcurl4 for SmartGit_
 
 _extract your smartgit.tar.gz by right clicking and "extract to" and start Terminal in smartgit/bin/ by right click and "open in Terminal"_
 
-
+[[images/git/smartgit.png]]
 
 ***
