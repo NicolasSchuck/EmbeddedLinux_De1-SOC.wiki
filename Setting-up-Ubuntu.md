@@ -108,4 +108,13 @@ _Restart your system after the Process has finished_
 
 ***
 
+# Comfort functions
+
+***
+
+## setting up drag and drop, shared folder and shared clipboard
+
+_drag and drop: on running VM -> devices -> drag and drop -> bidirectional_
+_drag and drop: on running VM -> devices -> drag and drop -> bidirectional_
+
 ## Next Page
