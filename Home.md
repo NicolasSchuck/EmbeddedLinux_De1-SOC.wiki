@@ -6,4 +6,4 @@ Setting up the [DE1-Soc](https://www.terasic.com.tw/cgi-bin/page/archive.pl?Lang
 Later on this will be adapted for the [DE10-Nano](https://www.terasic.com.tw/cgi-bin/page/archive.pl?Language=English&No=1046).
 
 ## Next Page
-Getting Started by setting up your [Virtual Machine](https://github.com/NicolasSchuck/EmbeddedLinux_De1-SOC/wiki/Setting-up-your-Oracle-VM-VirtualBox)!
+Getting Started by setting up your **[Virtual Machine](https://github.com/NicolasSchuck/EmbeddedLinux_De1-SOC/wiki/Setting-up-your-Oracle-VM-VirtualBox)**!
