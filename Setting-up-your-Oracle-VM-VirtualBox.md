@@ -87,8 +87,5 @@ _Adjust System Settings (**Depends also on your System Hardware**)_
 
 ***
 
-7. Install Ubuntu
-
-***
-
-### Setting up Ubuntu
+## Next Page
+[Setting up Ubuntu](https://github.com/NicolasSchuck/EmbeddedLinux_De1-SOC/wiki/Setting-up-Ubuntu)
