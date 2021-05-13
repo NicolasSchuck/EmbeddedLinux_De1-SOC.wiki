@@ -51,6 +51,8 @@ _Let the setup create a desktop icon and start Quartus_
 
 [[images/Ubuntu/settingUpQuartus/quartus9.png]]
 
+_Right click desktop icon -> choose "allow launching"_
+
 ***
 
 # Install SoC EDS Development Suite
