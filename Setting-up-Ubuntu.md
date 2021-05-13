@@ -60,4 +60,24 @@ _Choose your introduction settings_
 
 ***
 
+## Possible Network issues
+
+If you have no internet access with your VM this is a possible workaround to fix this issue.
+
+***
+
+_Open your "Network and Sharing Center_
+
+[[images/Ubuntu/network_issues/network2.png]]
+
+_Click on Change Adapter Options_
+
+[[images/Ubuntu/network_issues/network3.png]]
+
+_Select your regular Network and VirtualBox Network and activate a Network Bridge via right click_
+
+[[images/Ubuntu/network_issues/network4.png]]
+
+***
+
 ## Next Page
