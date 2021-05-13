@@ -55,8 +55,24 @@ _You will get this final page then click finish_
 
 _Copy "cyclonevbsp/soc_system_top.vhd" and "cyclonevbsp/pin_assignment_DE1_SoC.tcl" from [1] to your project folder_
 
-[[images/EmbeddedLinux/newProject/newProject8.png]]
+[[images/EmbeddedLinux/prepareHPS/prepareHPS3.png]]
 
-_Run Tcl script with "Tools -> Tcl Scripts..."_
+_Run Tcl script with "Tools -> Tcl Scripts..." select pin_assignment_DE1_SoC.tcl and click run (this may take some time)_
+
+[[images/EmbeddedLinux/prepareHPS/prepareHPS2.png]]
+
+_After the script has finished you will get a confirmation._
+
+[[images/EmbeddedLinux/prepareHPS/prepareHPS4.png]]
+
+_Launch now the Platform Designer "Tools -> Platform Designer"_
+
+[[images/EmbeddedLinux/prepareHPS/prepareHPS5.png]]
+
+_Create a new system "File -> New System" then save it "File -> Save" under soc_system.qsys_
+
+[[images/EmbeddedLinux/prepareHPS/prepareHPS6.png]]
+
+***
 
 ## Next Page
