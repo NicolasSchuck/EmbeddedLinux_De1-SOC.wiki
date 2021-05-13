@@ -128,6 +128,8 @@ _To get access with your user, you need to add your user to the vboxsf group, wh
 
 `sudo usermod -aG vboxsf here_username`
 
+**Restart your system to access your new functions.**
+
 ***
 
 ## Next Page
