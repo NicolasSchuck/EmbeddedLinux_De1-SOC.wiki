@@ -100,7 +100,44 @@ _Within Platform Designer Select Arria V/Cyclone V Hard Processor System and cli
 
 **_Peripheral Pins Tab:_**
 
-* _set SPIS1 pin to "HPS I/O Set 0" under SPI Controllers
+* _set SPIM1 pin to "HPS I/O Set 0" under SPI Controllers_
+* _set SPIM1 mode to "Single Slave Select" under SPI Controllers_
+* _set EMAC1 pin to "HPS I/O Set 0" under Ethernet Media Access Controller_
+* _set EMAC1 mode to "RGMII" under Ethernet Media Access Controller_
+* _set SDIO pin to "HPS I/O Set 0" under SD/MMC Controller_
+* _set SDIO mode to "4-bit Data" under SD/MMC Controller_
+* _set UART0 pin to "HPS I/O Set 0" under UART Controller_
+* _set UART0 mode to "No Flow Control" under UART Controller_
+* _set QSPI pin to "HPS I/O Set 0" under Quad SPI Flash Contoller_
+* _set QSPI mode to "1 SS" under Quad SPI Flash Controller_
+* _set USB1 pin to "HPS I/O Set 0" under USB Controllers_
+* _set USB1 PHY interface mode to "SDR with PHY clock output mode" under USB Controllers_
+* _set I2C0 pin to "HPS I/O Set 0" under I2C Controllers_
+* _set I2C0 mode to "I2C" under I2C Controllers_
+* _set I2C1 pin to "HPS I/O Set 0" under I2C Controllers_
+* _set I2C1 mode to "I2C" under I2C Controllers_
+
+* _set GPIO09 button_
+* _set GPIO35 button_
+* _set GPIO40 button_
+* _set GPIO48 button_
+* _set GPIO53 button_
+* _set GPIO54 button_
+* _set GPIO61 button_
+
+**_HPS Clocks Tab (Output Clocks):_**
+* _uncheck use default MPU clock frequency_
+* _set MPU clock to 800 MHz
+
+**_SDRAM Tab (PHY Settings)_**
+* _SDRAM Protocol "DDR3"
+* _Memory clock frequency 400 MHz under Clocks_
+* _PLL reference clock frequency: 25.0 MHz under Clocks_
+* _Supply Voltage 1.5 V DDR3 under Advanced PHY Settings_
+
+
+
+
 
 
 
