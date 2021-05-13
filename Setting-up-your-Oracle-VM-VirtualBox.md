@@ -39,7 +39,27 @@ _Start VirtualBox_
 
 ***
 
-5. Setup your Virtual Machine
+5. Execute VirtualBox Extension Pack
+
+***
+
+### Install Virtual Box Extension Pack
+
+_Click Install_
+
+[[images/VirtualBox_setup/VirtualBox_15.png]]
+
+_Click Accept_
+
+[[images/VirtualBox_setup/VirtualBox_16.png]]
+
+_Installation Successful_
+
+[[images/VirtualBox_setup/VirtualBox_17.png]]
+
+***
+
+6. Setup your Virtual Machine
 
 ***
 
