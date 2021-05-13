@@ -19,4 +19,6 @@ _first install git by opening your terminal with "CTRL + ALT + T" and use:_
 
 `sudo apt-get install git`
 
+_extract your smartgit.tar.gz_
+
 ***
