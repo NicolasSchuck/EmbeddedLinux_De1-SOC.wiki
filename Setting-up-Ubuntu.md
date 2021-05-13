@@ -115,6 +115,19 @@ _Restart your system after the Process has finished_
 ## setting up drag and drop, shared folder and shared clipboard
 
 _drag and drop: on running VM -> devices -> drag and drop -> bidirectional_
-_drag and drop: on running VM -> devices -> drag and drop -> bidirectional_
+
+_shared clipboard: on running VM -> devices -> shared clipboard -> bidirectional_
+
+_shared folder: on running VM -> devices -> shared folder -> shared folder..._
+
+[[images/Ubuntu/sharedFolder/shared1.png]]
+
+_choose path of the host system and select folder name for the VM_
+
+_To get access with your user, you need to add your user to the vboxsf group, which has access to your shared folder_
+
+`sudo usermod -aG vboxsf here_username`
+
+***
 
 ## Next Page
