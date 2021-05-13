@@ -64,3 +64,31 @@ _Installation Successful_
 ***
 
 ### Setting up VM
+
+_Click "New" in VirtualBox_
+
+[[images/VirtualBox_setup/VirtualBox_8.png]]
+
+_Activate Expert-Mode_
+
+[[images/VirtualBox_setup/VirtualBox_9.png]]
+
+_Adjust your VM Settings (**Your Selected RAM depends on your System Hardware**)_
+
+[[images/VirtualBox_setup/VirtualBox_10.png]]
+
+_Create your VirtualBox Disk Image (**Set 60GB to be save -> Quartus alone is up to 20 GB**)_
+
+[[images/VirtualBox_setup/VirtualBox_11.png]]
+
+_Adjust System Settings (**Depends also on your System Hardware**)_
+
+[[images/VirtualBox_setup/VirtualBox_14.png]]
+
+***
+
+7. Install Ubuntu
+
+***
+
+### Setting up Ubuntu
