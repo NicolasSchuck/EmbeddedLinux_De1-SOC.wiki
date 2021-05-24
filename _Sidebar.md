@@ -4,7 +4,5 @@
 * [Setting up Git](https://github.com/NicolasSchuck/EmbeddedLinux_De1-SOC/wiki/Setting-up-Git)
 * [Setting up Quartus](https://github.com/NicolasSchuck/EmbeddedLinux_De1-SOC/wiki/Setting-up-Quartus)
 * [Embedded Linux on DE1 SoC](https://github.com/NicolasSchuck/EmbeddedLinux_De1-SOC/wiki)
-
   * [Configure HPS Core](https://github.com/NicolasSchuck/EmbeddedLinux_De1-SOC/wiki/Embedded-Linux-on-DE1-SoC%3A-Configure-HPS-Core)
-  * [Init mode](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Init-mode)
-  * [Command line modifiers](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
+  * [Configure HPS Core](https://github.com/NicolasSchuck/EmbeddedLinux_De1-SOC/wiki/Embedded-Linux-on-DE1-SoC%3A-Configure-HPS-Core)
