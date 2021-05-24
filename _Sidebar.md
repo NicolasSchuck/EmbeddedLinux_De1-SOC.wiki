@@ -3,6 +3,6 @@
 * [Setting up Ubuntu](https://github.com/NicolasSchuck/EmbeddedLinux_De1-SOC/wiki/Setting-up-Ubuntu)
 * [Setting up Git](https://github.com/NicolasSchuck/EmbeddedLinux_De1-SOC/wiki/Setting-up-Git)
 * [Setting up Quartus](https://github.com/NicolasSchuck/EmbeddedLinux_De1-SOC/wiki/Setting-up-Quartus)
-* [Embedded Linux on DE1 SoC](https://github.com/NicolasSchuck/EmbeddedLinux_De1-SOC/wiki)
+* [Embedded Linux on DE1 SoC](https://github.com/NicolasSchuck/EmbeddedLinux_De1-SOC/wiki/Embedded-Linux-on-DE1-SoC)
   * [Configure HPS Core](https://github.com/NicolasSchuck/EmbeddedLinux_De1-SOC/wiki/Embedded-Linux-on-DE1-SoC%3A-Configure-HPS-Core)
   * [Building Linux Kernel on SD Card](https://github.com/NicolasSchuck/EmbeddedLinux_De1-SOC/wiki/Embedded-Linux-on-DE1-SoC%3A-Building-Linux-Kernel-on-SD-Card)
