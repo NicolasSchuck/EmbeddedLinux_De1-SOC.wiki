@@ -1,6 +1,6 @@
 ## Previous Page
 
-[1. Embedded Linux on DE1-SoC](https://github.com/NicolasSchuck/EmbeddedLinux_De1-SOC/wiki/1.-Embedded-Linux-on-DE1-SoC)
+[Configure HPS Core](https://github.com/NicolasSchuck/EmbeddedLinux_De1-SOC/wiki/Embedded-Linux-on-DE1-SoC%3A-Configure-HPS-Core)
 
 # Introduction
 
