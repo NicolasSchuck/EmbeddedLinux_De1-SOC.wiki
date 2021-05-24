@@ -153,7 +153,8 @@ ln -s $LINUX_TOP/linux-socfpga.a9/modules_install/lib/modules $LINUX_BIN/a9/
 
 ### Create top folder
 
-```mkdir cv_example.sdmmc
+```
+mkdir cv_example.sdmmc
 cd cv_example.sdmmc
 export TOP_FOLDER=`pwd`
 ```
@@ -251,7 +252,6 @@ cp ../cv_soc_devkit_ghrd/software/bootloader/u-boot-socfpga/u-boot-with-spl.sfp 
 ### prepare SD card image
 
 ```
-
 cd $TOP_FOLDER/sd_card
 sudo python3 ./make_sdimage_p3.py -f \
 -P u-boot-with-spl.sfp,num=3,format=raw,size=10M,type=A2  \
@@ -259,7 +259,6 @@ sudo python3 ./make_sdimage_p3.py -f \
 -P rootfs/*,num=2,format=ext3,size=300M \
 -s 512M \
 -n sdcard_cv.img
-
 ```
 
 ***
