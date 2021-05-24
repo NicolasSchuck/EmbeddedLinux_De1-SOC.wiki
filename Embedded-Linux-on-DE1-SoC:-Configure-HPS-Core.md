@@ -196,4 +196,4 @@ _Click Generate -> after generation is finished, save .qsys file_
 
 ## Next Page
 
-[2. Embedded Linux on DE1-SoC](https://github.com/NicolasSchuck/EmbeddedLinux_De1-SOC/wiki/2.-Embedded-Linux-on-DE1-SoC)
+[Building Linux Kernel on SD-Card](https://github.com/NicolasSchuck/EmbeddedLinux_De1-SOC/wiki/Embedded-Linux-on-DE1-SoC:-Building-Linux-Kernel-on-SD-Card)
