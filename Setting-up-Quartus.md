@@ -17,7 +17,7 @@ Now we are going to Setup our development envirionment, which we are going to ne
 
 _First install the libcanberra-gtk-module_
 
-`sudo apt-get install libcanberra-gtk-module libcanberra-gkt3-module`
+`sudo apt install libcanberra-gtk-module libcanberra-gtk3-module`
 
 _Extract Quartus-lite via right click menu_
 
