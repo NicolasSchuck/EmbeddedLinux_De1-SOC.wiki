@@ -1,0 +1,10 @@
+* [Home](https://github.com/NicolasSchuck/EmbeddedLinux_De1-SOC/wiki)
+* [Setting up your Oracle VM VirtualBox](https://github.com/NicolasSchuck/EmbeddedLinux_De1-SOC/wiki/Setting-up-your-Oracle-VM-VirtualBox)
+* [Setting up Ubuntu](https://github.com/NicolasSchuck/EmbeddedLinux_De1-SOC/wiki/Setting-up-Ubuntu)
+* [Setting up Git](https://github.com/NicolasSchuck/EmbeddedLinux_De1-SOC/wiki/Setting-up-Git)
+* [Setting up Quartus](https://github.com/NicolasSchuck/EmbeddedLinux_De1-SOC/wiki/Setting-up-Quartus)
+* [Embedded Linux on DE1 SoC](https://github.com/NicolasSchuck/EmbeddedLinux_De1-SOC/wiki)
+
+  * [1. Embedded Linux on DE1 SoC](https://github.com/NicolasSchuck/EmbeddedLinux_De1-SOC/wiki/Embedded-Linux-on-DE1-SoC%3A-1.-Embedded-Linux-on-DE1-SoC)
+  * [Init mode](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Init-mode)
+  * [Command line modifiers](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
