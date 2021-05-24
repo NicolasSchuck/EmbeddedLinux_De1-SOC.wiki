@@ -29,7 +29,6 @@ extract downloaded file here (pwd):
 
 ```
 tar xf gcc-arm-10.2-2020.11-x86_64-arm-none-linux-gnueabihf.tar.xz 
-
 ```
 
 add to PATH:
@@ -39,7 +38,6 @@ export PATH=`pwd`/gcc-arm-10.2-2020.11-x86_64-arm-none-linux-gnueabihf/bin:$PATH
 ```
 
 ## Install Linux packages to build Linux Kernel
-
 ```
 sudo apt-get install gawk wget git-core diffstat unzip texinfo \
 gcc-multilib  build-essential chrpath socat cpio python python3 \
