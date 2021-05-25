@@ -147,6 +147,29 @@ ln -s $LINUX_TOP/linux-socfpga.a9/arch/arm/boot/dts/socfpga_arria10_socdk_nand.d
 ln -s $LINUX_TOP/linux-socfpga.a9/modules_install/lib/modules $LINUX_BIN/a9/
 ```
 
+## Build rootfs
+
+```
+cd $LINUX_TOP
+mkdir rootfs && cd rootfs
+export set ROOTFS_TOP=`pwd`
+```
+
+
+
+```
+cd $ROOTFS_TOP
+rm -rf cv && mkdir cv && cd cv
+git clone -b gatesgarth git://git.yoctoproject.org/poky.git
+git clone -b master git://git.yoctoproject.org/meta-intel-fpga.git
+source poky/oe-init-build-env ./build
+echo 'MACHINE = "cyclone5"' >> conf/local.conf
+echo 'BBLAYERS += " ${TOPDIR}/../meta-intel-fpga "' >> conf/bblayers.conf
+# echo 'CORE_IMAGE_EXTRA_INSTALL += "openssh gdbserver"' >> conf/local.conf
+bitbake core-image-minimal
+ln -s $ROOTFS_TOP/cv/build/tmp/deploy/images/cyclone5/core-image-minimal-cyclone5.tar.gz $LINUX_BIN/a9/
+```
+
 ## Build U-boot
 
 ### Create top folder
