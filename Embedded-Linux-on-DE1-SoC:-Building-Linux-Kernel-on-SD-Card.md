@@ -38,6 +38,7 @@ export PATH=`pwd`/gcc-arm-10.2-2020.11-x86_64-arm-none-linux-gnueabihf/bin:$PATH
 ```
 
 ## Install Linux packages to build Linux Kernel
+
 ```
 sudo apt-get install gawk wget git-core diffstat unzip texinfo \
 gcc-multilib  build-essential chrpath socat cpio python python3 \
@@ -58,7 +59,6 @@ export linux-bin directory path as LINUX_BIN:
 
 ```
 export set LINUX_BIN=`pwd`/linux-bin
-
 ```
 
 generate folder a9 and a53 in linux-bin
