@@ -80,7 +80,7 @@ force remove linux folder and generate new linux folder
 rm -rf linux && mkdir linux
 ```
 
-expotrt linux folder path as LINUX_TOP
+export linux folder path as LINUX_TOP
 
 ```
 export set LINUX_TOP=`pwd`/linux
