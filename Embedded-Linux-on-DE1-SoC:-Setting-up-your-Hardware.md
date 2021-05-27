@@ -4,4 +4,8 @@
 # Introduction
 
 
+## Write Image to SD-Card
+
+## Connecting and Configuring Hardware
+
 ## Next Page
