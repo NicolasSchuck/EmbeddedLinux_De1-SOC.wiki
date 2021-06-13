@@ -64,6 +64,14 @@ _Click through the installation as in the Quartus setup_
 
 Now we are ready to start our first project.
 
+## Quartus 18
+
+Download the package and install it. -> needed to run quartus.
+
+[package libpng](security.ubuntu.com/ubuntu/pool/main/libp/libpng/libpng12-0_1.2.54-1ubuntu1.1_amd64.deb)
+
+sudo dpkg -i libpng12-0_1.2.54-1ubuntu1.1_amd64.deb
+
 ## Next Page
 
 [Embedded Linux on DE1-SoC](https://github.com/NicolasSchuck/EmbeddedLinux_De1-SOC/wiki/Embedded-Linux-on-DE1-SoC)
