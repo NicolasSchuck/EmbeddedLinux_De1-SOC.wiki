@@ -66,11 +66,23 @@ Now we are ready to start our first project.
 
 ## Quartus 18
 
+### Ubuntu 18
+
 Download the package and install it. -> needed to run quartus.
 
 link: security.ubuntu.com/ubuntu/pool/main/libp/libpng/libpng12-0_1.2.54-1ubuntu1.1_amd64.deb
 
-´sudo dpkg -i libpng12-0_1.2.54-1ubuntu1.1_amd64.deb´
+```
+sudo dpkg -i libpng12-0_1.2.54-1ubuntu1.1_amd64.deb
+```
+
+### Ubuntu 20
+
+```
+sudo add-apt-repository ppa:linuxuprising/libpng12
+sudo apt update
+sudo apt install libpng12-0
+```
 
 ## Next Page
 
