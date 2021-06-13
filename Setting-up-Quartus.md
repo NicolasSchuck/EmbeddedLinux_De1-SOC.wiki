@@ -68,9 +68,9 @@ Now we are ready to start our first project.
 
 Download the package and install it. -> needed to run quartus.
 
-[package libpng](security.ubuntu.com/ubuntu/pool/main/libp/libpng/libpng12-0_1.2.54-1ubuntu1.1_amd64.deb)
+link: security.ubuntu.com/ubuntu/pool/main/libp/libpng/libpng12-0_1.2.54-1ubuntu1.1_amd64.deb
 
-sudo dpkg -i libpng12-0_1.2.54-1ubuntu1.1_amd64.deb
+´sudo dpkg -i libpng12-0_1.2.54-1ubuntu1.1_amd64.deb´
 
 ## Next Page
 
