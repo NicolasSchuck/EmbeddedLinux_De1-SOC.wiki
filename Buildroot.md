@@ -142,8 +142,7 @@ Default values
 | Games | -DEFAULT- |
 | Graphic libraries and applications (graphic/text) | -DEFAULT- |
 | Hardware handling | -DEFAULT- |
-| Interpreters language and scripting | Perl |
-| custom module selection | No need Perl libraries/modules |
+| Interpreters language and scripting | Perl YES [*]|
 | Libraries | -DEFAULT- |
 | Mail | -DEFAULT- |
 | Miscellaneous | -DEFAULT- |
