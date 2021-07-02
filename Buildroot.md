@@ -171,7 +171,7 @@ Default values
 | U-Boot | YES [*] |
 | Build System | Legacy |
 | U-Boot Version | Custom Git repository  |
-| URL of custom repository | https://github.com/altera-opensource/u-boot-socfpga |
+| URL of custom repository | https://github.com/altera-opensource/u-boot-socfpga.git |
 | Custom repository version | ACDS20.1_REL_GSRD_PR |
 | Custom U-Boot patches | -NONE- |
 | U-Boot binary format | u-boot.img |
