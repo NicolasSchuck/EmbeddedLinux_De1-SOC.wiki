@@ -98,3 +98,92 @@ Default values
 | Custom scripts to run inside the fakeroot environment | -NONE- | |
 | Custom scripts to run after creating filesystem images | -NONE- | |
 
+### Kernel
+
+| Item  | Value |
+| ------------- | ------------- |
+| Linux Kernel | YES [*] |
+| Kernel version | Custom Git repository |
+| URL of custom repo | https://github.com/altera-opensource/linux-socfpga.git |
+| Custom repository version | ACDS21.1_REL_GSRD_PR |
+| Kernel configuration | Using an in-tree defconfig file |
+| Defconfig name | socfpga |
+| Additional configuration fragment files | -NONE- |
+| Custom boot logo file path | -NONE- |
+| Kernel binary format | zImage |
+| Kernel compression format | gzip compression |
+| Build a Device Tree Blob (DTB) | YES [*] |
+| DTB is build by kernel itself | NO [] |
+| In-tree device Tree Source file names | YOUR_PATH |
+| Out-of-tree Device Tree Source file paths | -NONE- |
+| Keep the directory name of the Device Tree | NO [] |
+| Build Device Tree with overlay support | NO [] |
+| Install kernel image to /boot in target | NO [] |
+| Needs host OpenSSL | NO [] |
+| Needs host libelf | NO [] |
+| Linux Kernel Extensions | -NONE- |
+| Linux Kernel Tools | -NONE- |
+
+### Target Packages
+
+| Item  | Value |
+| ------------- | ------------- |
+| BusyBox configuration file to use? | package/busybox/busybox.config |
+| Additional BusyBox configuration fragment files | -NONE- |
+| Show packages that are also provided by busybox | NO [] |
+| Individual binaries | NO [] |
+| Install the watchdog deamon startup script | NO [] |
+| Audio and video applications | -DEFAULT- |
+| Compressors and decompressors | -DEFAULT- |
+| Debugging, profiling and benchmark | Gdb, gdbserver |
+| Development tools | -DEFAULT- |
+| Filesystem and flash utilities | -DEFAULT- |
+| Fonts, cursors, icons, sounds and themes | -DEFAULT- |
+| Games | -DEFAULT- |
+| Graphic libraries and applications (graphic/text) | -DEFAULT- |
+| Hardware handling | -DEFAULT- |
+| Interpreters language and scripting | Perl |
+| custom module selection | No need Perl libraries/modules |
+| Libraries | -DEFAULT- |
+| Mail | -DEFAULT- |
+| Miscellaneous | -DEFAULT- |
+| Networking applications | openssh |
+| Package managers | -DEFAULT- |
+| Security | -DEFAULT- |
+| Real Time | -DEFAULT- |
+| Shell and utilities | -DEFAULT- | 
+| System Tools | -DEFAULT- |
+| Text editors and viewers | -DEFAULT- | 
+
+### Filesystem Images
+
+| Item  | Value |
+| ------------- | ------------- |
+| ext2/3/4 root filesystem | YES [*] |
+| ext2/3/4 variant | ext3 |
+| exact size | 204000 |
+| Compression method | no compression |
+| tar the root filesystem | YES [*] |
+
+### Bootloaders
+
+| Item  | Value |
+| ------------- | ------------- |
+| U-Boot | YES [*] |
+| Build System | Legacy |
+| U-Boot Version | Custom Git repository  |
+| URL of custom repository | https://github.com/altera-opensource/linux-socfpga |
+| Custom repository version | ACDS20.1_REL_GSRD_PR |
+| Custom U-Boot patches | -NONE- |
+| U-Boot binary format | u-boot.img |
+
+### Host utilities
+
+-NOTHING-
+
+### Legacy config options
+
+-DEFAULT-
+
+
+
