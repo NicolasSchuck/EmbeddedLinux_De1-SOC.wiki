@@ -6,7 +6,7 @@
 
 Now we are going to Setup our development envirionment, which we are going to need to implement our embedded Linux system.
 
-**DISCLAIMER: ** I did run into problems using SoC EDS Development Suite 20.1 and Quartus Prime Lite Edition 20.1. I would recomend using version 18.1 for both tools. The installation process is basically the same so I kept the 20.1 Screenshots.
+**DISCLAIMER:** I did run into problems using SoC EDS Development Suite 20.1 and Quartus Prime Lite Edition 20.1. I would recomend using version 18.1 for both tools. The installation process is basically the same so I kept the 20.1 Screenshots.
 
 # Setting up
 
