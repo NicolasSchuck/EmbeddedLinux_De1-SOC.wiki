@@ -10,8 +10,9 @@ The source files to this are available on pre-release [v.0.0.3](https://github.c
 
 ## GPIO Hardware Module
 
+[gpio_test.vhd](https://github.com/NicolasSchuck/EmbeddedLinux_De1-SOC/blob/master/DE1-SoC/ip/gpio_test/gpio_test.vhd)
+
 ```
--- gpio_test.vhd
 library ieee;
 use ieee.std_logic_1164.all;
 use ieee.std_logic_unsigned.all;
@@ -58,11 +59,88 @@ end architecture;
 ```
 * _Open "Tools->Plattform Designer"_
 * _Click on "PI Catalog->Project->New Component..." to open the Component Editor_
+* _Edit the component "Name" and "Display Name" in the "Component Type" tab_
 
 [[images/EmbeddedLinux/instantiateSystem/componentEditor1.png]]
 
+* _Add your hdl file to Synthesis Files (Files Tab) and press "Analyze Synthesis Files"_
 
+[[images/EmbeddedLinux/instantiateSystem/componentEditor2.png]]
+
+* _Configure the Associated Reset of avalon_slave_0 as reset_
+
+[[images/EmbeddedLinux/instantiateSystem/componentEditor3.png]]
+
+* _Edit signals via "View->Signals"_
+
+[[images/EmbeddedLinux/instantiateSystem/componentEditor4.png]]
+
+* _Connect your component clock/reset/avalon_slave_0 and export conduit_end as "gpio_test_external_connection"_
+* _Set the Base address of the avalon_slave_0 to 0x0004_0000 and End address to 0x0004_0001_
 
 [[images/EmbeddedLinux/instantiateSystem/gpio_test.png]]
+
+* _Save your .qsys file and click "Generate HDL"_
+* _Add new conduits to the DE1SoC component definition_
+
+[[images/EmbeddedLinux/instantiateSystem/topLevel1.png]]
+
+* _Map the physical connection_
+
+[[images/EmbeddedLinux/instantiateSystem/topLevel2.png]]
+
+* _Start Compilation_
+* _Test the Model via "Tools->Programmer"_
+* _Click "Auto Detect" select "5CSEMA5" and "OK" then "Yes"_
+* _Select "5CSEMA5" and "Change File"_
+* _Choose "./output_files/DE1_SoC.sof"_
+* _Check "Program/Configure" and click "Start"_
+
+[[images/EmbeddedLinux/instantiateSystem/program.png]]
+
+* _The LEDs between switches and 7-segment display should go off_
+* _Generate rbf and bsp-editor output as usual_
+* _Generate dts file first by executing embedded_command_shell.sh_
+
+```
+sopc2dts --input DE1_SoC.sopcinfo --output DE1_SoC.dts --type dts --board soc_system_board_info.xml --board hps_common_board_info.xml --clocks
+```
+
+* _Edit DE1_SoC.dts change "unknown" to "test"_
+* _Add line compatible = "test, driver-1.0";_
+
+[[images/EmbeddedLinux/instantiateSystem/dts.png]]
+
+* _Generate dtb from dts_
+
+```
+dtc -I dts -O dtb -o DE1_SoC.dtb DE1_SoC.dts
+```
+
+* _Copy dts to Buildroot_
+* _Build Kernel as usual_
+* _Create SD-Card image as usual_
+* _Flash SD-Card_
+
+## Console program to access Lightweight Bridge
+
+* _Create custom header "hps_0.h"_
+
+```
+cd ~/intelFPGA/18.1/embedded
+./embedded_command_shell.sh 
+
+cd ProjectLocation/
+
+PATH=~/intelFPGA_lite/18.1/quartus/sopc_builder/bin:$PATH
+
+sopc-create-header-files DE1_SoC.sopcinfo --single hps_0.h --module hps_0
+```
+
+* _Create new Eclipse project and add hps_0.h and hps.h from "<altera>/18.1/embedded/ip/altera/hps/altera_hps/hwlib/include/soc_cv_av/socal"
+* _Add [gpio_test_devmem.h](https://github.com/NicolasSchuck/EmbeddedLinux_De1-SOC/blob/master/driver/gpio_test/src/gpio_test_devmem.h) and [gpio_test_devmem.c](https://github.com/NicolasSchuck/EmbeddedLinux_De1-SOC/blob/master/driver/gpio_test/src/gpio_test_devmem.c) to your project and start compilation_
+* _Push the generated binary to the DE1_SoC via SSH and execute it by handing over the desired parameters_
+* _with -s you are able to read the Switch status_
+* _with -l <uint8_t> you are able to Switch the LED status (each bit stands for a LED)_
 
 ## Next Page
