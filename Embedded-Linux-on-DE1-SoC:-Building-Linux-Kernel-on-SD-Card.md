@@ -76,10 +76,17 @@ cd software/spl_bsp
 make
 ```
 
+* _Generate .rbf_
+
+```
+cd ./ProjectLocation/output_files
+quartus_cpf -c -o bitstream_compression=on DE1-SoC.sof DE1_SoC.rbf
+```
+
 * _Generate device tree_
 
 ```
-cd ../..
+cd ./ProjectLocation/
 sopc2dts --input DE1_SoC.sopcinfo --output DE1_SOC.dtb --type dtb --board soc_system_board_info.xml --board hps_common_board_info.xml --clocks
 ```
 
