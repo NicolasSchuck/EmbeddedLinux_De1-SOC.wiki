@@ -9,3 +9,4 @@
   * [Buildroot](https://github.com/NicolasSchuck/EmbeddedLinux_De1-SOC/wiki/Embedded-Linux-on-DE1-SoC%3A-Buildroot)
   * [Testing your Embedded Linux](https://github.com/NicolasSchuck/EmbeddedLinux_De1-SOC/wiki/Embedded-Linux-on-DE1-SoC%3A-Testing-your-Embedded-Linux)
 * [Setting up Eclipse for Cross Development](https://github.com/NicolasSchuck/EmbeddedLinux_De1-SOC/wiki/Setting-up-Eclipse-for-Cross-Development)
+* [Accessing IO via lightweight HPS to FPGA bridge](https://github.com/NicolasSchuck/EmbeddedLinux_De1-SOC/wiki/Accessing-IO-via-lightweight-HPS-to-FPGA-bridge)
