@@ -1,108 +1,185 @@
 ## Previous Page
 
-[Configure HPS Core](https://github.com/NicolasSchuck/EmbeddedLinux_De1-SOC/wiki/Embedded-Linux-on-DE1-SoC%3A-Configure-HPS-Core)
-
 # Introduction
+Download [Buildroot](https://buildroot.org/download.html) and configure your Linux Kernel.
 
-Now we are going to setup our first Embedded Linux project. This page will be based on the previously mentioned [Document](http://oa.upm.es/45352/1/DE1-SoC_Embedded_Linux_Systems_1_9.pdf) [1] of Mariano Ruiz and Antonio Carpeño. The task is to update it and get it running on newer tool versions.
+# Configuration
 
-This is just a step by step manual to document my project. For more detailed information review [1].
-
-***
-
-## Adding Files to Project
-
-* _add soc_system.qip to project "Project -> Add/remove Files in Project..."_
-* _add soc_system.top.vhd to project "Project -> Add/remove Files in Project..."_
-* _"apply" and quit with "OK"_
-* _set soc_system_top.vhd as top level via right click_
-
-[[images/EmbeddedLinux/instantiateSystem/instantiateSystem1.png]]
-
-* _copy the component declaration generated in "./DE1_SoC/DE1_SoC.cmp" to your top level "./DE1_SoC_top.vhd" in the declarative zone of your achitecture_
-* _remove “hps_p_h2f_reset_reset_n” for now_
-
-## Verify Design
-
-* _Execute "Analysis and Synthesis" (CTRL + K) to verify your design up to now (this may take some minutes)_
-* _run hps_sdram_p0_pin_assignments.tcl "Tools -> Tcl Scrips..." under folder "submodules"_
-
-[[images/EmbeddedLinux/instantiateSystem/instantiateSystem2.png]]
-
-## Compile Design
-
-* _compile the Design "Start Compilation" (CTRL + L) (get a coffe... this will take some time - 10 to 20 minutes depending on your system)_
-
-## Convert .sof to .rbf via SoC EDS Command Shell
-
-_open terminal in "intelFPGA/20.1/embedded"_
-
-`./embedded_command_shell.sh`
-
-`cd ~/pathOfYourOutputFolder`
-
-`quartus_cpf -c -o bitstream_compression=on nameOfSof.sof nameOfRbf.rbf`
+Use this Command in the Buildroot directory:
 
 ***
 
-## Generate Preloader
-
-* _Execute "embedded_command_shell.sh"_
-
 ```
-cd ~/intelFPGA/18.1/embedded
-./embedded_command_shell.sh 
-cd ~/ProjectLocation/
+make menuconfig
 ```
 
-* _Run the BSP Editor_
-
-```
-bsp-editor
-```
-
-[[images/EmbeddedLinux/instantiateSystem/bsp_editor1.png]]
-
-* _Click "File->New HPS BSP..."_
-
-[[images/EmbeddedLinux/instantiateSystem/bsp_editor2.png]]
-
-* _Select "hps_isw_handoff/DE1_SoC_hps_0" as Preloader settings directory, click "OK" then "Generate"_
-
-* _Build the preloader image_
-
-```
-cd software/spl_bsp
-make
-```
-
-* _Generate device tree_
-
-```
-cd ../..
-sopc2dts --input DE1_SoC.sopcinfo --output DE1_SOC.dtb --type dtb --board soc_system_board_info.xml --board hps_common_board_info.xml --clocks
-```
-
-## Create U-Boot script
-
-`nano boot.script`
-
-```
-#boot.script
-fatload mmc 0:1 $fpgadata DE1_SoC.rbf;
-fpga load 0 $fpgadata $filesize;
-setenv fdtimage DE1_SoC.dtb;
-run bridge_enable_handoff;
-run mmcload;
-run mmcboot;
-```
-
-## Generate u-boot.scr
-
-```
-./software/bootloader/u-boot-socfpga/tools/mkimage -A arm -O linux -T script -C none -a 0 -e 0 -n "My script" -d boot.script u-boot.scr
-```
 
 ***
 
-## Next Page
+### Target Options
+
+| Item  | Value |
+| ------------- | ------------- |
+| Target Architecture | ARM (little endian) |
+| Target Binary Format | ELF |
+| Target Architecture Variant | cortex-A9 |
+| Enable Neon SIMD extension support | YES [*] |
+| Enable VFP extension support | YES [*] |
+| Target ABI | EABIhf |
+| Floating point strategy | NEON |
+| ARM instruction set | ARM |
+
+### Build options
+
+Default values
+
+### Toolchain
+
+| Item | Value |
+| ------------- | ------------- |
+| Toolchain type | Buildroot toolchain |
+| custom toolchain vendor name | buildroot |
+| C library | glibc |
+| Kernel Headers | Linux 5.10.x kernel headers |
+| Install glibc utilities | YES [*] |
+| Binutils Version | binutils 2.36.1 |
+| Additional binutils options | -NONE- |
+| GCC compiler Version | gcc 10.x |
+| Additional gcc options | -NONE- |
+| Enable C++ support | YES [*] |
+| Enable Fortran support | NO [] |
+| Enable D language support | NO [] |
+| Enable compiler link-time-optimization support | NO [] |
+| Enable compiler OpenMP support | NO [] |
+| Enable compiler graphite support | NO [] |
+| Build cross gdb for the host | YES [*] |
+| TUI support | NO [] |
+| Python support | None |
+| Simulator support | NO [] |
+| GDB debugger Version | gdb 10.x |
+| Copy gconv libraries | NO [] |
+| Extra toolchain libraries to be copied to target | -NONE- |
+| Enable MMU support | YES [*] |
+| Target Optimizations | -NONE- |
+| Target linker options | -NONE- |
+| Register toolchain within Eclipse Buildroot plug-in | NO [] |
+
+### System Configuration
+
+| Item  | Value | Subvalues |
+| ------------- | ------------- | ------------- |
+| Root FS skeleton | default target skeleton | |
+| System hostname | de1-soc | |
+| System banner | Embedded Linux SoC - DE1-SoC | |
+| Password encoding | sha-256 | |
+| Init system | BusyBox | |
+| /dev management | Dynamic using devtmpfs only | |
+| Path to the permission tables | system/device_table.txt | |
+| support extended attributes in device tables | NO [] | |
+| Use symlinks to /usr for /bin, /sbin and /lib | NO [] | |
+| Enable root login with password | YES [*] | |
+| Root password | YOUR_PASSWORD | |
+| Run a getty (login prompt) after boot | YES [*] | |
+| | TTY port | ttyS0 |
+| | Baudrate | 115200 |
+| | TERM environment variable | vt 100
+| | other options to pass to getty | -NONE- |
+| remount root filesystem read-write during boot | YES [*] | |
+| Network interface to configure through DHCP | eth0 | |
+| Set the system´s default PATH | /bin:/sbin:/usr/sbin | |
+| Purge unwanted locales | YES [*] | |
+| Locales to keep | C en_US | |
+| Generate locale data | -NONE- | |
+| Enable Native Language Support (NLS) | NO [] | |
+| Install timezone info | NO [] | |
+| Path to the users tables | /home/<user>/ut/test | |
+| Root filesystem overlay directories | -NONE- | |
+| Custom scripts to run before creating filesystem images | -NONE- | |
+| Custom scripts to run inside the fakeroot environment | -NONE- | |
+| Custom scripts to run after creating filesystem images | -NONE- | |
+
+### Kernel
+
+| Item  | Value |
+| ------------- | ------------- |
+| Linux Kernel | YES [*] |
+| Kernel version | Custom Git repository |
+| URL of custom repo | https://github.com/altera-opensource/linux-socfpga.git |
+| Custom repository version | ACDS21.1_REL_GSRD_PR |
+| Kernel configuration | Using an in-tree defconfig file |
+| Defconfig name | socfpga |
+| Additional configuration fragment files | -NONE- |
+| Custom boot logo file path | -NONE- |
+| Kernel binary format | zImage |
+| Kernel compression format | gzip compression |
+| Build a Device Tree Blob (DTB) | YES [*] |
+| DTB is build by kernel itself | NO [] |
+| In-tree device Tree Source file names | YOUR_PATH |
+| Out-of-tree Device Tree Source file paths | -NONE- |
+| Keep the directory name of the Device Tree | NO [] |
+| Build Device Tree with overlay support | NO [] |
+| Install kernel image to /boot in target | NO [] |
+| Needs host OpenSSL | NO [] |
+| Needs host libelf | NO [] |
+| Linux Kernel Extensions | -NONE- |
+| Linux Kernel Tools | -NONE- |
+
+### Target Packages
+
+| Item  | Value |
+| ------------- | ------------- |
+| BusyBox configuration file to use? | package/busybox/busybox.config |
+| Additional BusyBox configuration fragment files | -NONE- |
+| Show packages that are also provided by busybox | NO [] |
+| Individual binaries | NO [] |
+| Install the watchdog deamon startup script | NO [] |
+| Audio and video applications | -DEFAULT- |
+| Compressors and decompressors | -DEFAULT- |
+| Debugging, profiling and benchmark | Gdb, gdbserver |
+| Development tools | -DEFAULT- |
+| Filesystem and flash utilities | -DEFAULT- |
+| Fonts, cursors, icons, sounds and themes | -DEFAULT- |
+| Games | -DEFAULT- |
+| Graphic libraries and applications (graphic/text) | -DEFAULT- |
+| Hardware handling | -DEFAULT- |
+| Interpreters language and scripting | Perl YES [*]|
+| Libraries | -DEFAULT- |
+| Mail | -DEFAULT- |
+| Miscellaneous | -DEFAULT- |
+| Networking applications | openssh |
+| Package managers | -DEFAULT- |
+| Security | -DEFAULT- |
+| Real Time | -DEFAULT- |
+| Shell and utilities | -DEFAULT- | 
+| System Tools | -DEFAULT- |
+| Text editors and viewers | -DEFAULT- | 
+
+### Filesystem Images
+
+| Item  | Value |
+| ------------- | ------------- |
+| ext2/3/4 root filesystem | YES [*] |
+| ext2/3/4 variant | ext3 |
+| exact size | 204000 |
+| Compression method | no compression |
+| tar the root filesystem | YES [*] |
+
+### Bootloaders
+
+| Item  | Value |
+| ------------- | ------------- |
+| U-Boot | YES [*] |
+| Build System | Legacy |
+| U-Boot Version | Custom Git repository  |
+| URL of custom repository | https://github.com/altera-opensource/u-boot-socfpga.git |
+| Custom repository version | ACDS20.1_REL_GSRD_PR |
+| Custom U-Boot patches | -NONE- |
+| U-Boot binary format | u-boot.img |
+
+### Host utilities
+
+-NOTHING-
+
+### Legacy config options
+
+-DEFAULT-
