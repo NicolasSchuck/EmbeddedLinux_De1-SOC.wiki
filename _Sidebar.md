@@ -8,3 +8,4 @@
   * [Building Linux Kernel on SD Card](https://github.com/NicolasSchuck/EmbeddedLinux_De1-SOC/wiki/Embedded-Linux-on-DE1-SoC%3A-Building-Linux-Kernel-on-SD-Card)
   * [Buildroot](https://github.com/NicolasSchuck/EmbeddedLinux_De1-SOC/wiki/Embedded-Linux-on-DE1-SoC%3A-Buildroot)
   * [Testing your Embedded Linux](https://github.com/NicolasSchuck/EmbeddedLinux_De1-SOC/wiki/Embedded-Linux-on-DE1-SoC%3A-Testing-your-Embedded-Linux)
+* [Setting up Eclipse for Cross Development](https://github.com/NicolasSchuck/EmbeddedLinux_De1-SOC/wiki/Setting-up-Eclipse-for-Cross-Development)
