@@ -1,7 +1,9 @@
 ## Previous Page
 
+[Building Linux Kernel on SD-Card](https://github.com/NicolasSchuck/EmbeddedLinux_De1-SOC/wiki/Embedded-Linux-on-DE1-SoC:-Building-Linux-Kernel-on-SD-Card)
+
 # Introduction
-Download [Buildroot](https://buildroot.org/download.html) and configure your Linux Kernel.
+Pull buildroot with git from this repository: "git://git.buildroot.net/buildroot" and Check out the "2018.11.x" Branch.
 
 # Configuration
 
@@ -12,7 +14,6 @@ Use this Command in the Buildroot directory:
 ```
 make menuconfig
 ```
-
 
 ***
 
@@ -40,25 +41,23 @@ Default values
 | Toolchain type | Buildroot toolchain |
 | custom toolchain vendor name | buildroot |
 | C library | glibc |
-| Kernel Headers | Linux 5.10.x kernel headers |
-| Install glibc utilities | YES [*] |
-| Binutils Version | binutils 2.36.1 |
+| Kernel Headers | Same as kernel being build |
+| Custom kernel headers series | 4.9.x |
+| Binutils Version | binutils 2.31.1 |
 | Additional binutils options | -NONE- |
-| GCC compiler Version | gcc 10.x |
+| GCC compiler Version | gcc 6.x |
 | Additional gcc options | -NONE- |
 | Enable C++ support | YES [*] |
 | Enable Fortran support | NO [] |
-| Enable D language support | NO [] |
 | Enable compiler link-time-optimization support | NO [] |
 | Enable compiler OpenMP support | NO [] |
 | Enable compiler graphite support | NO [] |
 | Build cross gdb for the host | YES [*] |
 | TUI support | NO [] |
-| Python support | None |
+| Python support | No [] |
 | Simulator support | NO [] |
-| GDB debugger Version | gdb 10.x |
+| GDB debugger Version | gdb 8.2.x |
 | Copy gconv libraries | NO [] |
-| Extra toolchain libraries to be copied to target | -NONE- |
 | Enable MMU support | YES [*] |
 | Target Optimizations | -NONE- |
 | Target linker options | -NONE- |
@@ -71,7 +70,7 @@ Default values
 | Root FS skeleton | default target skeleton | |
 | System hostname | de1-soc | |
 | System banner | Embedded Linux SoC - DE1-SoC | |
-| Password encoding | sha-256 | |
+| Password encoding | md5 | |
 | Init system | BusyBox | |
 | /dev management | Dynamic using devtmpfs only | |
 | Path to the permission tables | system/device_table.txt | |
@@ -82,17 +81,16 @@ Default values
 | Run a getty (login prompt) after boot | YES [*] | |
 | | TTY port | ttyS0 |
 | | Baudrate | 115200 |
-| | TERM environment variable | vt 100
+| | TERM environment variable | vt100
 | | other options to pass to getty | -NONE- |
 | remount root filesystem read-write during boot | YES [*] | |
 | Network interface to configure through DHCP | eth0 | |
 | Set the system´s default PATH | /bin:/sbin:/usr/sbin | |
-| Purge unwanted locales | YES [*] | |
-| Locales to keep | C en_US | |
+| Purge unwanted locales | no [] | |
 | Generate locale data | -NONE- | |
 | Enable Native Language Support (NLS) | NO [] | |
 | Install timezone info | NO [] | |
-| Path to the users tables | /home/<user>/ut/test | |
+| Path to the users tables | ./full_users_table.txt | |
 | Root filesystem overlay directories | -NONE- | |
 | Custom scripts to run before creating filesystem images | -NONE- | |
 | Custom scripts to run inside the fakeroot environment | -NONE- | |
@@ -105,7 +103,7 @@ Default values
 | Linux Kernel | YES [*] |
 | Kernel version | Custom Git repository |
 | URL of custom repo | https://github.com/altera-opensource/linux-socfpga.git |
-| Custom repository version | ACDS21.1_REL_GSRD_PR |
+| Custom repository version | ACDS18.0_REL_GSRD_PR |
 | Kernel configuration | Using an in-tree defconfig file |
 | Defconfig name | socfpga |
 | Additional configuration fragment files | -NONE- |
@@ -113,11 +111,8 @@ Default values
 | Kernel binary format | zImage |
 | Kernel compression format | gzip compression |
 | Build a Device Tree Blob (DTB) | YES [*] |
-| DTB is build by kernel itself | NO [] |
-| In-tree device Tree Source file names | YOUR_PATH |
-| Out-of-tree Device Tree Source file paths | -NONE- |
-| Keep the directory name of the Device Tree | NO [] |
-| Build Device Tree with overlay support | NO [] |
+| In-tree device Tree Source file names | -NONE- |
+| Out-of-tree Device Tree Source file paths | ./DE1_SoC.dts |
 | Install kernel image to /boot in target | NO [] |
 | Needs host OpenSSL | NO [] |
 | Needs host libelf | NO [] |
@@ -133,26 +128,26 @@ Default values
 | Show packages that are also provided by busybox | NO [] |
 | Individual binaries | NO [] |
 | Install the watchdog deamon startup script | NO [] |
-| Audio and video applications | -DEFAULT- |
-| Compressors and decompressors | -DEFAULT- |
-| Debugging, profiling and benchmark | Gdb, gdbserver |
-| Development tools | -DEFAULT- |
-| Filesystem and flash utilities | -DEFAULT- |
-| Fonts, cursors, icons, sounds and themes | -DEFAULT- |
-| Games | -DEFAULT- |
-| Graphic libraries and applications (graphic/text) | -DEFAULT- |
-| Hardware handling | -DEFAULT- |
+| Audio and video applications | -NONE- |
+| Compressors and decompressors | -NONE- |
+| Debugging, profiling and benchmark | gdb, gdbserver |
+| Development tools | -NONE- |
+| Filesystem and flash utilities | -NONE- |
+| Fonts, cursors, icons, sounds and themes | -NONE- |
+| Games | -NONE- |
+| Graphic libraries and applications (graphic/text) | -NONE- |
+| Hardware handling | -openocd- |
 | Interpreters language and scripting | Perl YES [*]|
 | Libraries | -DEFAULT- |
-| Mail | -DEFAULT- |
-| Miscellaneous | -DEFAULT- |
-| Networking applications | openssh |
-| Package managers | -DEFAULT- |
-| Security | -DEFAULT- |
-| Real Time | -DEFAULT- |
-| Shell and utilities | -DEFAULT- | 
-| System Tools | -DEFAULT- |
-| Text editors and viewers | -DEFAULT- | 
+| Mail | -NONE- |
+| Miscellaneous | -NONE- |
+| Networking applications | ifupdown scripts, openssh |
+| Package managers | -NONE- |
+| Real Time | -NONE- |
+| Security | -NONE- |
+| Shell and utilities | -NONE- | 
+| System Tools | -NONE- |
+| Text editors and viewers | -NONE- | 
 
 ### Filesystem Images
 
@@ -170,11 +165,13 @@ Default values
 | ------------- | ------------- |
 | U-Boot | YES [*] |
 | Build System | Legacy |
+| U-Boot board name | socfpga_cyclone5 |
 | U-Boot Version | Custom Git repository  |
 | URL of custom repository | https://github.com/altera-opensource/u-boot-socfpga.git |
-| Custom repository version | ACDS20.1_REL_GSRD_PR |
+| Custom repository version | ACDS18.0_REL_GSRD_PR |
 | Custom U-Boot patches | -NONE- |
-| U-Boot binary format | u-boot.img |
+| Install U-Boot SPL binary image | YES [*] |
+| U-Boot SPL/TPL binary images name(s) | spl/u-boot-spl.bin |
 
 ### Host utilities
 
@@ -183,3 +180,39 @@ Default values
 ### Legacy config options
 
 -DEFAULT-
+
+### Build the Kernel
+
+## Users Table
+
+_Add a users table to your kernel for additional users with non root priviliges_
+
+```
+#full_users_table.txt
+socfpga -1 fpga -1 =socfpga /home/socfpga /bin/sh - Socfpga user
+```
+## Generate a .dts File
+
+```
+cd ~/intelFPGA/18.1/embedded
+./embedded_command_shell.sh 
+cd ~/ProjectLocation/
+sopc2dts --input DE1_SoC.sopcinfo --output DE1_SoC.dts --type dts --board soc_system_board_info.xml --board hps_common_board_info.xml --clocks
+```
+
+## Copy Files
+
+_Copy "full_users_table.txt" and "DE1_SoC.dts" to your buildroot folder_
+
+## make
+
+```
+cd ~/buildroot
+make
+```
+
+_This can take up to four Hours on a Virtual Machine depending on your System_
+
+## Next Page
+
+[Testing your Embedded Linux](https://github.com/NicolasSchuck/EmbeddedLinux_De1-SOC/wiki/Embedded-Linux-on-DE1-SoC%3A-Testing-your-Embedded-Linux)
