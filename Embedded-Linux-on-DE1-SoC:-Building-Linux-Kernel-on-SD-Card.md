@@ -114,6 +114,6 @@ run mmcboot;
 
 ## Next Page
 
-
+[Buildroot](https://github.com/NicolasSchuck/EmbeddedLinux_De1-SOC/wiki/Embedded-Linux-on-DE1-SoC%3A-Buildroot)
 
 
