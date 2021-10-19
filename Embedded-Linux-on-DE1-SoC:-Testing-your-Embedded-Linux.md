@@ -40,13 +40,13 @@ sudo python3 ./make_sdimage_p3.py \
 -n de1soc-sd-card.img
 ```
 
-[[images/EmbeddedLinux/newProject/sd_card.png]]
+[[images/EmbeddedLinux/testing/sd_card.png]]
 
 * Flash Image to SD-Card
 * Set up your DE1-SoC hardware (Voltage Supply/Ethernet/USB-B (USB-BlasterII)/Mini-USB (SerialPort)/SD-Card (with Linux Image))
 * Open a Terminal Program (for example PuTTY) with the following configuration
 
-[[images/EmbeddedLinux/newProject/PuTTY.png]]
+[[images/EmbeddedLinux/testing/PuTTY.png]]
 
 * Press the red button on your Board -> the Board should start up and your kernel runs (showing in terminal)
 * After a while you will get to the login line (login as root or other user with the corresponding password)
