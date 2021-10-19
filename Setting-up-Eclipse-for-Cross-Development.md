@@ -11,12 +11,12 @@ Now we are going to set up Eclipse to Cross Compile executable Software for our 
 * _Open a terminal and type 'eclipse'_
 * _Open the eclipse Marketplace and install Eclipse Embedded C/C++_
 
-[[images/EmbeddedLinux/instantiateSystem/marketplace.png]]
+[[images/EmbeddedLinux/cross/marketplace.png]]
 
 * _Create a new Project "C Managed Build -> Executable/Hello World Arm C Project -> Arm Cross GCC_
 * _Setup your toolchain_
 
-[[images/EmbeddedLinux/instantiateSystem/toolchain.png]]
+[[images/EmbeddedLinux/cross/toolchain.png]]
 
 * _compile your "HelloWorld" and push it (via ssh) to your DE1-SoC_
 * _execute the program by going to the location of "HelloWorld" (via terminal) and type `./HelloWorld`_
