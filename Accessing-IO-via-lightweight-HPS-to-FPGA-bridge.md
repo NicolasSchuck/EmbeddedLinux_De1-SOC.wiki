@@ -61,33 +61,33 @@ end architecture;
 * _Click on "PI Catalog->Project->New Component..." to open the Component Editor_
 * _Edit the component "Name" and "Display Name" in the "Component Type" tab_
 
-[[images/EmbeddedLinux/instantiateSystem/componentEditor1.png]]
+[[images/EmbeddedLinux/lightweight/componentEditor1.png]]
 
 * _Add your hdl file to Synthesis Files (Files Tab) and press "Analyze Synthesis Files"_
 
-[[images/EmbeddedLinux/instantiateSystem/componentEditor2.png]]
+[[images/EmbeddedLinux/lightweight/componentEditor2.png]]
 
 * _Configure the Associated Reset of avalon_slave_0 as reset_
 
-[[images/EmbeddedLinux/instantiateSystem/componentEditor3.png]]
+[[images/EmbeddedLinux/lightweight/componentEditor3.png]]
 
 * _Edit signals via "View->Signals"_
 
-[[images/EmbeddedLinux/instantiateSystem/componentEditor4.png]]
+[[images/EmbeddedLinux/lightweight/componentEditor4.png]]
 
 * _Connect your component clock/reset/avalon_slave_0 and export conduit_end as "gpio_test_external_connection"_
 * _Set the Base address of the avalon_slave_0 to 0x0004_0000 and End address to 0x0004_0001_
 
-[[images/EmbeddedLinux/instantiateSystem/gpio_test.png]]
+[[images/EmbeddedLinux/lightweight/gpio_test.png]]
 
 * _Save your .qsys file and click "Generate HDL"_
 * _Add new conduits to the DE1SoC component definition_
 
-[[images/EmbeddedLinux/instantiateSystem/topLevel1.png]]
+[[images/EmbeddedLinux/lightweight/topLevel1.png]]
 
 * _Map the physical connection_
 
-[[images/EmbeddedLinux/instantiateSystem/topLevel2.png]]
+[[images/EmbeddedLinux/lightweight/topLevel2.png]]
 
 * _Start Compilation_
 * _Test the Model via "Tools->Programmer"_
@@ -96,7 +96,7 @@ end architecture;
 * _Choose "./output_files/DE1_SoC.sof"_
 * _Check "Program/Configure" and click "Start"_
 
-[[images/EmbeddedLinux/instantiateSystem/program.png]]
+[[images/EmbeddedLinux/lightweight/program.png]]
 
 * _The LEDs between switches and 7-segment display should go off_
 * _Generate rbf and bsp-editor output as usual_
@@ -109,7 +109,7 @@ sopc2dts --input DE1_SoC.sopcinfo --output DE1_SoC.dts --type dts --board soc_sy
 * _Edit DE1_SoC.dts change "unknown" to "test"_
 * _Add line compatible = "test, driver-1.0";_
 
-[[images/EmbeddedLinux/instantiateSystem/dts.png]]
+[[images/EmbeddedLinux/lightweight/dts.png]]
 
 * _Generate dtb from dts_
 
