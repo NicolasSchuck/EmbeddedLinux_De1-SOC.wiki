@@ -54,7 +54,7 @@ sudo python3 ./make_sdimage_p3.py \
 * Press the red button on your Board -> the Board should start up and your kernel runs (showing in terminal)
 * After a while you will get to the login line (login as root or other user with the corresponding password)
 * Get the IP-Address of the DE1-SoC via `ifconfig` command in Putty
-* Try to connect via ssh://IP_ADDRESS/ (an easy way to do so is via Ubuntu)
+* Try to connect via ssh://IP_ADDRESS/ (an easy way to do so is via Ubuntu shown in the picture below -> after clicking connecting enter the non root user login information)
 
 [[images/EmbeddedLinux/testing/ssh.png]]
 
