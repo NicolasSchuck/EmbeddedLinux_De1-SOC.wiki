@@ -136,7 +136,13 @@ dtc -I dts -O dtb -o DE1_SoC.dtb DE1_SoC.dts
 
 * _Copy dts to Buildroot_
 * _Build Kernel as usual_
-* _Create SD-Card image as usual_
+
+```
+cd buildrootLocation/
+make
+```
+
+* _Create SD-Card image as usual by following this [process](https://github.com/NicolasSchuck/EmbeddedLinux_De1-SOC/wiki/Embedded-Linux-on-DE1-SoC%3A-Testing-your-Embedded-Linux)_
 * _Flash SD-Card_
 
 ## Console program to access Lightweight Bridge
