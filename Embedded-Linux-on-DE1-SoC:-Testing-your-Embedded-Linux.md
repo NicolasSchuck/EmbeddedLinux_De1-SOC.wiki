@@ -42,16 +42,22 @@ sudo python3 ./make_sdimage_p3.py \
 
 [[images/EmbeddedLinux/testing/sd_card.png]]
 
-* Flash Image to SD-Card
-* Set up your DE1-SoC hardware (Voltage Supply/Ethernet/USB-B (USB-BlasterII)/Mini-USB (SerialPort)/SD-Card (with Linux Image))
+* Flash Image to SD-Card (for example with the Disks applicaiton on Ubuntu -> select Drive -> Restore Disk Image... -> Select Image)
+
+[[images/EmbeddedLinux/testing/Disks
+
+* Set up your DE1-SoC hardware (connect Voltage Supply / Ethernet / USB-B (USB-BlasterII) / Mini-USB (SerialPort) and insert SD-Card (with Linux Image))
 * Open a Terminal Program (for example PuTTY) with the following configuration
 
 [[images/EmbeddedLinux/testing/PuTTY.png]]
 
 * Press the red button on your Board -> the Board should start up and your kernel runs (showing in terminal)
 * After a while you will get to the login line (login as root or other user with the corresponding password)
-* Get the IP-Address of the DE1-SoC via `ifconfig`
-* Try to connect via ssh://IP_ADDRESS/
+* Get the IP-Address of the DE1-SoC via `ifconfig` command in Putty
+* Try to connect via ssh://IP_ADDRESS/ (an easy way to do so is via Ubuntu)
+
+[[images/EmbeddedLinux/testing/ssh.png]]
+
 
 Now you should have a running Linux System. 
 
