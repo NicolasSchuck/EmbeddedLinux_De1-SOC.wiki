@@ -7,6 +7,12 @@ Pull buildroot with git from this repository: "git://git.buildroot.net/buildroot
 
 # Configuration
 
+Install ncurses package:
+
+```
+sudo apt-get install libncurses5-dev libncursesw5-dev
+```
+
 Use this Command in the Buildroot directory:
 
 ***
