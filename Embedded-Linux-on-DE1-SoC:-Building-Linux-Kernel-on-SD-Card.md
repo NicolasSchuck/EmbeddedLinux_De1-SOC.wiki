@@ -47,7 +47,7 @@ _open terminal in "intelFPGA/20.1/embedded"_
 
 ## Generate Preloader
 
-# Install needed Packages
+* _Install needed Packages_
 
 ```
 sudo apt-get install gawk wget git-core diffstat unzip texinfo \
