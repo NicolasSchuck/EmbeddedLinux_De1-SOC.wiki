@@ -99,7 +99,24 @@ end architecture;
 [[images/EmbeddedLinux/lightweight/program.png]]
 
 * _The LEDs between switches and 7-segment display should go off_
-* _Generate rbf and bsp-editor output as usual_
+
+* _Generate bsp-editor output_
+
+```
+cd ~/intelFPGA/18.1/embedded
+./embedded_command_shell.sh 
+bsp-editor
+```
+
+* _Generate rbf and output_
+
+```
+cd ~/intelFPGA/18.1/embedded
+./embedded_command_shell.sh 
+cd ~/ProjectLocation/output_files
+quartus_cpf -c -o bitstream_compression=on DE1-SoC.sof DE1_SoC.rbf
+```
+
 * _Generate dts file first by executing embedded_command_shell.sh_
 
 ```
