@@ -58,6 +58,11 @@ sudo python3 ./make_sdimage_p3.py \
 
 [[images/EmbeddedLinux/testing/ssh.png]]
 
+* Another way to do that is with the scp command
+
+´´´
+scp fileToCopy usrName@IP_ADDRESS:/home/usrName/
+´´´
 
 Now you should have a running Linux System. 
 
