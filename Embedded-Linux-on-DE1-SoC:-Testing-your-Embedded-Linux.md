@@ -44,7 +44,7 @@ sudo python3 ./make_sdimage_p3.py \
 
 * Flash Image to SD-Card (for example with the Disks applicaiton on Ubuntu -> select Drive -> Restore Disk Image... -> Select Image)
 
-[[images/EmbeddedLinux/testing/Disks
+[[images/EmbeddedLinux/testing/Disks.png]]
 
 * Set up your DE1-SoC hardware (connect Voltage Supply / Ethernet / USB-B (USB-BlasterII) / Mini-USB (SerialPort) and insert SD-Card (with Linux Image))
 * Open a Terminal Program (for example PuTTY) with the following configuration
