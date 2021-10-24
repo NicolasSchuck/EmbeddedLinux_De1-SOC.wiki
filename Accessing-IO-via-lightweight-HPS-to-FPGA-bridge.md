@@ -160,10 +160,33 @@ PATH=~/intelFPGA_lite/18.1/quartus/sopc_builder/bin:$PATH
 sopc-create-header-files DE1_SoC.sopcinfo --single hps_0.h --module hps_0
 ```
 
-* _Create new Eclipse project and add hps_0.h and hps.h from "<altera>/18.1/embedded/ip/altera/hps/altera_hps/hwlib/include/soc_cv_av/socal"
+* _Create new Eclipse project and add hps_0.h and hps.h from "<altera>/18.1/embedded/ip/altera/hps/altera_hps/hwlib/include/soc_cv_av/socal"_
 * _Add [gpio_test_devmem.h](https://github.com/NicolasSchuck/EmbeddedLinux_De1-SOC/blob/master/driver/gpio_test/src/gpio_test_devmem.h) and [gpio_test_devmem.c](https://github.com/NicolasSchuck/EmbeddedLinux_De1-SOC/blob/master/driver/gpio_test/src/gpio_test_devmem.c) to your project and start compilation_
-* _Push the generated binary to the DE1_SoC via SSH and execute it by handing over the desired parameters_
+* _Push the generated binary to the DE1_SoC via SSH_
+
+* _login via PuttY as root user and copy the binary to the root directory_
+
+```
+cp home/socfpga .
+```
+
+* _execute it by handing over the desired parameters_
+
+```
+./gpio_test -h
+```
+
+_or_
+
+```
+./gpio_test -l 99
+```
+
+_or_
+
+```
+./gpio_test -s
+```
+
 * _with -s you are able to read the Switch status_
 * _with -l <uint8_t> you are able to Switch the LED status (each bit stands for a LED)_
-
-## Next Page
