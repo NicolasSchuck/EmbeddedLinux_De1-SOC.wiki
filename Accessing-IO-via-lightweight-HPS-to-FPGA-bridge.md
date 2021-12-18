@@ -167,7 +167,8 @@ sopc-create-header-files DE1_SoC.sopcinfo --single hps_0.h --module hps_0
 * _login via PuttY as root user and copy the binary to the root directory_
 
 ```
-cp home/socfpga .
+cd ..
+cp home/socfpga/gpio_test .
 ```
 
 * _execute it by handing over the desired parameters_
