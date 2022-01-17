@@ -164,6 +164,10 @@ sopc-create-header-files DE1_SoC.sopcinfo --single hps_0.h --module hps_0
 * _Add [gpio_test_devmem.h](https://github.com/NicolasSchuck/EmbeddedLinux_De1-SOC/blob/master/driver/gpio_test/src/gpio_test_devmem.h) and [gpio_test_devmem.c](https://github.com/NicolasSchuck/EmbeddedLinux_De1-SOC/blob/master/driver/gpio_test/src/gpio_test_devmem.c) to your project and start compilation_
 * _Push the generated binary to the DE1_SoC via SSH_
 
+```
+scp fileToCopy usrName@IP_ADDRESS:/home/usrName/
+```
+
 * _login via PuttY as root user and copy the binary to the root directory_
 
 ```
